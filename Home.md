@@ -64,6 +64,12 @@ return JSON object with fields:
 
 ## drugs
 
+`GET /drug/<Int (drug-id)>`
+
+return JSON object with fields:
+
+* name
+
 `GET /drug/requested`
 
 returns a JSON array of drug-id for the top-N (30?) most recently requested drugs
