@@ -35,6 +35,7 @@ post a 1 or a 0
 
 JSON object with fields:
 
+* name
 * address
 * phone number
 
@@ -46,6 +47,7 @@ returns Int (pharmacy-id)
 
 return JSON object with fields:
 
+* name
 * address
 * phone number
 * drugs: [ array of <Int (drug-id)> ]
