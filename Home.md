@@ -47,7 +47,8 @@ returns Int (pharmacy-id)
 
 JSON object with fields:
 
-* name
+* name: string
+* last_requested: seconds from epoch, UTC-0
 
 returns Int (drug-id)
 
