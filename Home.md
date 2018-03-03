@@ -2,6 +2,8 @@ Welcome to the ineedmymeds wiki!
 
 # API
 
+The API endpoint is [http://ineedmymeds.ca/api/v1/](http://ineedmymeds.ca/api/v1/)
+
 ## search
 
 `GET /search?drug=<drug strings>&location=<location string>`
