@@ -43,6 +43,14 @@ JSON object with fields:
 
 returns Int (pharmacy-id)
 
+`POST /drug`
+
+JSON object with fields:
+
+* name
+
+returns Int (drug-id)
+
 ## pharmacy
 
 `GET /pharmacy/<Int (pharmacy-id)>`
