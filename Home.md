@@ -1,0 +1,57 @@
+Welcome to the ineedmymeds wiki!
+
+# API
+
+## search
+
+`GET /search?drug=<drug strings>&location=<location string>`
+
+returns JSON object with fields:
+
+* drug-id: integer, the drug being searched
+* other-drugs: [ array of object { id: integer, name: string } ]
+* pharmacies: [ array of Int (pharmacy-id) ]
+* known: boolean (whether the drug is known or not)
+
+The array of pharmacies is ranked by proximity / availability
+
+## availability
+
+`GET /drug/<Int (drug-id)>/at/<Int (pharmacy-id)>/available`
+
+returns JSON object with fields
+
+* probability: float, likelihood it will be available (algorithm TBD)
+* last_seen: date, in seconds after epoch in UTC-0
+* last_seen_by_pharmacist: date, in seconds after epoch in UTC-0
+
+`POST /drug/<Int (drug-id)>/at/<Int (pharmacy-id)>/available?by-pharmacist=(0|1)`
+
+post a 1 or a 0
+
+## onboarding
+
+`POST /pharmacy`
+
+JSON object with fields:
+
+* address
+* phone number
+
+returns Int (pharmacy-id)
+
+## pharmacy
+
+`GET /pharmacy/<Int (pharmacy-id)>`
+
+return JSON object with fields:
+
+* address
+* phone number
+* drugs: [ array of <Int (drug-id)> ]
+
+## drugs
+
+`GET /drug/requested`
+
+returns a JSON array of drug-id for the top-N (30?) most recently requested drugs
