@@ -93,3 +93,7 @@ Comments:
 "Doc" is unnormalized (json doc)
 "Parts" will be character 3 grams
 "Loc" is gps location. We need the correction factor for Vancouver as don't want to install a GIS
+
+# Data sources
+
+* Data Drug database from Debian package [freemedforms-freedata](https://packages.debian.org/sid/freemedforms-freedata) (free extra-data for the FreeMedForms project). SQLite3 file at `/usr/share/freemedforms/datapacks/appinstalled/drugs/master.db`.
