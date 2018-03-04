@@ -11,8 +11,8 @@ The API endpoint is [http://ineedmymeds.ca/api/v1/](http://ineedmymeds.ca/api/v1
 returns JSON object with fields:
 
 * drug-id: integer, the drug being searched
-* other-drugs: [ array of object { id: integer, name: string } ]
-* pharmacies: [ array of Int (pharmacy-id) ]
+* other-drugs: [ array of objects { id: integer, name: string } ]
+* pharmacies: [ array of objects {pharmacy-id: integer, pharmacy-name: string, pharmacy-address: string, pharmacy-phone: string} ]
 * known: boolean (whether the drug is known or not)
 
 The array of pharmacies is ranked by proximity / availability
