@@ -74,3 +74,22 @@ return JSON object with fields:
 `GET /drug/requested`
 
 returns a JSON array of drug-id for the top-N (30?) most recently requested drugs
+
+# DB
+
+Tables:
+
+* DrugDoc (id, doc)
+* PharmaDoc (id, doc)
+* DrugNames (name, drug_id)
+* DrugNameParts (part, drug_id)
+* DrugRequests (drug_id, when_requested, location_lat, location_long)
+* PharmaLoc (pharma_id, lat, long)
+* Searches (search_str, when_requested)
+* Availabilities (pharma_id, drug_id, availability, when_updated, by_pharmacist)
+
+Comments:
+
+"Doc" is unnormalized (json doc)
+"Parts" will be character 3 grams
+"Loc" is gps location. We need the correction factor for Vancouver as don't want to install a GIS
