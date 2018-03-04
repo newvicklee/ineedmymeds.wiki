@@ -97,3 +97,4 @@ Comments:
 # Data sources
 
 * Data Drug database from Debian package [freemedforms-freedata](https://packages.debian.org/sid/freemedforms-freedata) (free extra-data for the FreeMedForms project). SQLite3 file at `/usr/share/freemedforms/datapacks/appinstalled/drugs/master.db`.
+* After Hours Pharmacies (https://catalogue.data.gov.bc.ca/dataset/after-hours-pharmacies-in-bc/resource/681b4fa5-13a5-4273-a189-fc101f0f8356)
